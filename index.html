@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Pixel Gallery</h1>
+        <p>Explore the world through pictures</p>
+    </header>
+
+    <main class="container">
+        <section class="gallery_intro">
+            <h2>Your Collection</h2>
+            <p>Discover Beautiful moments captured through the lens</p>
+        </section>
+
+        <section class="filters">
+            <button class="filter_btn active" data-category="all"> All </button>
+            <button class="filter_btn" data-category="nature"> Nature </button>
+            <button class="filter_btn" data-category="architecture"> Architecture </button>
+            <button class="filter_btn" data-category="cars"> Cars </button>
+        </section>
+
+        <section class="gallery">
+
+            <div class="gallery_item" data-category="nature">
+                <img src="nature.jpeg" alt="Nature" loading="lazy">
+                <h3>Beautiful Nature</h3>
+            </div>
+
+            <div class="gallery_item" data-category="architecture">
+                <img src="architecture1.jpeg" alt="Architecture" loading="lazy">
+                <h3>Modern Architecture</h3>
+            </div>
+
+            <div class="gallery_item" data-category="cars">
+                <img src="car2.jpeg" alt="Cars" loading="lazy">
+                <h3>Luxury Cars</h3>
+            </div>
+
+            <div class="gallery_item" data-category="nature">
+                <img src="nature1.webp" alt="Nature" loading="lazy">
+                <h3>Beautiful Nature</h3>
+            </div>
+
+            <div class="gallery_item" data-category="architecture">
+                <img src="museum.webp" alt="Architecture" loading="lazy">
+                <h3>Museum</h3>
+            </div>
+
+            <div class="gallery_item" data-category="cars">
+                <img src="car1.jpeg" alt="Cars" loading="lazy">
+                <h3>Racing Car</h3>
+            </div>
+
+            <div class="gallery_item" data-category="nature">
+                <img src="natue2.jpeg" alt="Nature" loading="lazy">
+                <h3>Waterfall</h3>
+            </div>
+
+            <div class="gallery_item" data-category="architecture">
+                <img src="architecture2.jpeg" alt="Architecture" loading="lazy">
+                <h3>Modern Architecture</h3>
+            </div>
+
+            <div class="gallery_item" data-category="cars">
+                <img src="vintage.webp" alt="Cars" loading="lazy">
+                <h3>Vintage Cars</h3>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close_btn" id="closeBtn">&times;</button>
+        <button class="prev_btn" id="prevBtn">&#10094;</button>
+
+        <div class="lightbox_content">
+            <img alt="" id="lightboxImage">
+            <p id="lightboxCaption"></p>
+        </div>
+
+        <button class="next_btn" id="nextBtn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
